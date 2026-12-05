@@ -1,0 +1,125 @@
+/* =====================================================================
+   GLOBAL POLISH - smooth feel + soft shadows + lighter borders
+   (main.jsx me sabse last import hota hai, isliye ye sab par apply hoga)
+   ===================================================================== */
+
+/* ---------- Smooth ---------- */
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+/* Har page open hote hi halka fade-in (sirf opacity, taaki fixed elements na bigdein) */
+@keyframes pageFadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+#root > div,
+#root > main {
+  animation: pageFadeIn 0.6s ease both;
+}
+
+a, button, input, select, textarea, img {
+  transition-property: color, background-color, border-color, box-shadow, transform, opacity, filter;
+  transition-duration: 0.25s;
+  transition-timing-function: ease;
+}
+img { image-rendering: auto; }
+
+/* ---------- Font halka ---------- */
+h1, h2, h3, h4, h5, h6 { font-weight: 500; }
+strong, b { font-weight: 600; }
+body { font-weight: 400; }
+p { font-weight: 400; }
+.nav-link { font-weight: 600 !important; }
+
+/* ---------- Soft box-shadow: saare pages ke cards par ---------- */
+.info-card,
+.refund-box,
+.before-book-intro,
+.facility-card,
+.feature-item,
+.detail-item,
+.stat-item-clone,
+.terms-policy-item,
+.collage-box,
+.content-card,
+.photo-card,
+.contact-detail-item,
+.ocean-amenity-item,
+.oceanparadise-room-card,
+.contact-form-box,
+.contact-faq-item,
+.contact-visit-card {
+  box-shadow: 0 6px 22px rgba(30, 41, 90, 0.09);
+  border-radius: 16px;
+}
+.info-card:hover,
+.facility-card:hover,
+.feature-item:hover,
+.detail-item:hover,
+.collage-box:hover,
+.content-card:hover {
+  box-shadow: 0 14px 34px rgba(30, 41, 90, 0.15);
+}
+.collage-box,
+.photo-card { overflow: hidden; }
+
+/* Images / hero / sliders */
+.hero-slider-container,
+.contact-map-wrapper,
+.about-image-left-clone img,
+.about-image-right-clone img {
+  box-shadow: 0 10px 30px rgba(30, 41, 90, 0.14);
+}
+.about-image-left-clone img,
+.about-image-right-clone img { border-radius: 16px; }
+
+/* Buttons */
+.cta-button,
+.book-now-btn,
+.mobile-book-btn,
+.booking-action-clone,
+.contact-submit-btn,
+.contact-directions-btn,
+.oceanparadise-book-btn {
+  box-shadow: 0 4px 16px rgba(65, 105, 225, 0.22);
+}
+
+/* ---------- Header / Footer ---------- */
+.header { box-shadow: 0 2px 18px rgba(30, 41, 90, 0.08); }
+.header.scrolled { box-shadow: 0 6px 24px rgba(30, 41, 90, 0.14); }
+
+/* ---------- Lighter borders + radius (inputs & fields) ---------- */
+input, select, textarea {
+  border-color: #e0e6f3;
+}
+input:not([type="checkbox"]):not([type="radio"]),
+select,
+textarea {
+  border-radius: 10px;
+}
+.react-datepicker__input-container input {
+  border-radius: 12px;
+}
+.react-datepicker {
+  border-radius: 14px !important;
+  border: 1px solid #d6e0f2 !important;
+  box-shadow: 0 12px 32px rgba(30, 41, 90, 0.16) !important;
+  overflow: hidden;
+}
+
+/* Photo page content card - left border halka */
+.content-card { border-left: 3px solid rgba(91, 127, 232, 0.55); }
+
+/* ---------- Accessibility ---------- */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  #root > div, #root > main { animation: none !important; }
+  * { transition-duration: 0.01ms !important; }
+}

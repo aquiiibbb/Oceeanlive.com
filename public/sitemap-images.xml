@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://www.oceanparadisehotel.us/</loc>
+    <image:image>
+      <image:loc>https://www.oceanparadisehotel.us/og-image.jpg</image:loc>
+      <image:title>Ocean Paradise Hotel and Resort in Ocean Shores WA</image:title>
+      <image:caption>Ocean Paradise Hotel and Resort at 773 Ocean Shores Blvd NW, Ocean Shores, WA 98569.</image:caption>
+      <image:geo_location>Ocean Shores, Washington, USA</image:geo_location>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.oceanparadisehotel.us/rooms</loc>
+    <image:image>
+      <image:loc>https://www.oceanparadisehotel.us/og-image.jpg</image:loc>
+      <image:title>Ocean Paradise Hotel rooms in Ocean Shores WA</image:title>
+      <image:caption>Affordable rooms and suites near Ocean Shores beach with free WiFi, indoor pool, and free parking.</image:caption>
+      <image:geo_location>Ocean Shores, Washington, USA</image:geo_location>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.oceanparadisehotel.us/amenities</loc>
+    <image:image>
+      <image:loc>https://www.oceanparadisehotel.us/og-image.jpg</image:loc>
+      <image:title>Ocean Paradise Hotel amenities in Ocean Shores WA</image:title>
+      <image:caption>Hotel amenities include beach access, indoor pool, hot tub, free WiFi, free parking, and mini golf.</image:caption>
+      <image:geo_location>Ocean Shores, Washington, USA</image:geo_location>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.oceanparadisehotel.us/photo</loc>
+    <image:image>
+      <image:loc>https://www.oceanparadisehotel.us/og-image.jpg</image:loc>
+      <image:title>Ocean Paradise Hotel photo gallery in Ocean Shores WA</image:title>
+      <image:caption>Photo gallery for Ocean Paradise Hotel and Resort in Ocean Shores, Washington.</image:caption>
+      <image:geo_location>Ocean Shores, Washington, USA</image:geo_location>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.oceanparadisehotel.us/contact</loc>
+    <image:image>
+      <image:loc>https://www.oceanparadisehotel.us/og-image.jpg</image:loc>
+      <image:title>Ocean Paradise Hotel location and directions</image:title>
+      <image:caption>Find Ocean Paradise Hotel at 773 Ocean Shores Blvd NW, Ocean Shores, WA 98569.</image:caption>
+      <image:geo_location>773 Ocean Shores Blvd NW, Ocean Shores, Washington 98569, USA</image:geo_location>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.oceanparadisehotel.us/pet-friendly-hotel-ocean-shores/</loc>
+    <image:image>
+      <image:loc>https://www.oceanparadisehotel.us/og-image.jpg</image:loc>
+      <image:title>Pet friendly hotel in Ocean Shores WA</image:title>
+      <image:caption>Ocean Paradise Hotel and Resort offers pet-friendly stays near Ocean Shores beach.</image:caption>
+      <image:geo_location>Ocean Shores, Washington, USA</image:geo_location>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.oceanparadisehotel.us/hotel-with-pool-ocean-shores-wa/</loc>
+    <image:image>
+      <image:loc>https://www.oceanparadisehotel.us/og-image.jpg</image:loc>
+      <image:title>Hotel with pool in Ocean Shores WA</image:title>
+      <image:caption>Ocean Paradise Hotel and Resort has indoor pool and hot tub amenities for Ocean Shores guests.</image:caption>
+      <image:geo_location>Ocean Shores, Washington, USA</image:geo_location>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.oceanparadisehotel.us/cheap-hotel-ocean-shores-wa/</loc>
+    <image:image>
+      <image:loc>https://www.oceanparadisehotel.us/og-image.jpg</image:loc>
+      <image:title>Cheap hotel in Ocean Shores WA</image:title>
+      <image:caption>Affordable Ocean Shores hotel near beach access with free parking and WiFi.</image:caption>
+      <image:geo_location>Ocean Shores, Washington, USA</image:geo_location>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.oceanparadisehotel.us/hotel-near-ocean-shores-beach/</loc>
+    <image:image>
+      <image:loc>https://www.oceanparadisehotel.us/og-image.jpg</image:loc>
+      <image:title>Hotel near Ocean Shores beach</image:title>
+      <image:caption>Ocean Paradise Hotel and Resort is near Ocean Shores beach access on the Washington coast.</image:caption>
+      <image:geo_location>Ocean Shores, Washington, USA</image:geo_location>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.oceanparadisehotel.us/ocean-shores-hotel-with-free-parking/</loc>
+    <image:image>
+      <image:loc>https://www.oceanparadisehotel.us/og-image.jpg</image:loc>
+      <image:title>Ocean Shores hotel with free parking</image:title>
+      <image:caption>Ocean Paradise Hotel and Resort offers free parking for Ocean Shores hotel guests.</image:caption>
+      <image:geo_location>Ocean Shores, Washington, USA</image:geo_location>
+    </image:image>
+  </url>
+</urlset>

@@ -1,0 +1,26 @@
+# =========================================================
+# OCEAN PARADISE HOTEL & RESORT
+# https://www.oceanparadisehotel.us
+# Ocean Shores, WA
+# =========================================================
+
+User-agent: *
+Allow: /
+
+# Block unnecessary files
+Disallow: /admin/
+Disallow: /api/
+Disallow: /src/
+Disallow: /.git/
+Disallow: /node_modules/
+
+# Allow important assets
+Allow: /static/
+Allow: /images/
+
+# Main Sitemap
+Sitemap: https://www.oceanparadisehotel.us/sitemap.xml
+
+# Additional Sitemaps
+Sitemap: https://www.oceanparadisehotel.us/sitemap-main.xml
+Sitemap: https://www.oceanparadisehotel.us/sitemap-images.xml
