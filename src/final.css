@@ -1,0 +1,103 @@
+/* =====================================================================
+   FINAL OVERRIDES  (main.jsx me sabse last import)
+   1) Fonts   2) Hero heights (photo upar se na kate)   3) Compact tabs
+   4) Amenity category icons (gray svg)
+   ===================================================================== */
+:root{
+  --font-head:'Playfair Display',Georgia,'Times New Roman',serif;
+  --font-body:'DM Sans','Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+}
+
+/* ---------- FONTS ---------- */
+body,body :where(*:not(svg):not(svg *):not(i)){font-family:var(--font-body)!important}
+body h1,body h2,body h3,body h4,body h5,body h6,
+body .hp-title,body .hp-eyebrow-none,
+body [class*="title"]:not([class*="subtitle"]):not(.react-datepicker__title),
+body .ocean-hero-content-overlay h1,
+body .logo-text{font-family:var(--font-head)!important;letter-spacing:-.2px}
+/* card / small headings read better in the clean sans */
+body .hp-know h3,body .hp-highlight h3,body .hp-explore h3,body .ct-quick-card h3,
+body .contact-faq-question h3,body .footer-section-clone h3,body .oceanparadise-card-title,
+body .ocean-item-details h3,body h5{font-family:var(--font-body)!important;letter-spacing:0}
+body{font-size:16px;line-height:1.6}
+body p{line-height:1.7}
+body h1,body h2{font-weight:600}
+.ocean-hero-content-overlay h1,.hp-hero-content h1{font-weight:600;letter-spacing:-.5px}
+.hp-hero-content p,.ocean-hero-content-overlay p{font-weight:400}
+.nav-link,.header .nav-link{font-weight:500!important;font-size:15px}
+
+/* ---------- HERO: height badhai + upar ka hissa na kate ---------- */
+.hp-hero{height:clamp(580px,calc(100vh - var(--header-h,112px)),820px)}
+.hp-hero-img{object-position:center 20%}
+.hp-hero-content{padding-top:30px}
+.hp-cta{min-height:340px}
+.hp-cta>img{object-position:center 25%}
+
+.ocean-hero-banner{height:clamp(260px,38vh,380px);min-height:260px;background:#1f2937}
+.ocean-hero-img{object-position:center 30%}
+.ocean-hero-content-overlay h1{font-size:clamp(2rem,4.5vw,3rem)!important;margin-bottom:.5rem}
+.ocean-hero-content-overlay p{font-size:clamp(1rem,2vw,1.2rem)}
+.hp-cta-body{padding:44px 24px}
+
+@media(max-width:768px){
+  .hp-hero{height:clamp(600px,82vh,720px)}
+  .hp-hero-img{object-position:center 18%}
+  .hp-cta{min-height:320px}
+  .ocean-hero-banner{height:clamp(240px,32vh,300px);min-height:240px}
+}
+@media(max-width:480px){
+  .ocean-hero-banner{height:clamp(220px,30vh,280px);min-height:220px}
+}
+
+/* ---------- 4 tabs (highlights) : height kam ---------- */
+.hp-highlights{padding:76px 0 36px}
+.hp-highlight{padding:14px 20px;gap:14px}
+.hp-highlight-ico{width:42px;height:42px}
+.hp-highlight-ico svg{width:22px;height:22px}
+.hp-highlight h3{font-size:15.5px;line-height:1.3}
+.hp-highlight p{font-size:13px;margin-top:2px;line-height:1.4}
+@media(max-width:560px){.hp-highlight{padding:12px 16px}}
+
+/* ---------- Amenities category heading + gray svg icon ---------- */
+.ocean-amenity-category h2{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.ocean-cat-ico{display:inline-flex;align-items:center;justify-content:center;width:60px;height:60px;flex-shrink:0;border-radius:16px;background:linear-gradient(145deg,#eef2f7,#dde4ee);border:1px solid #d3dbe6;color:#3b4a5e;box-shadow:0 6px 14px rgba(55,65,81,.12),inset 0 1px 0 #fff}
+.ocean-cat-ico svg{width:38px;height:38px;stroke-width:1.8}
+@media(max-width:560px){.ocean-cat-ico{width:48px;height:48px;border-radius:13px}.ocean-cat-ico svg{width:30px;height:30px}}
+
+/* ---------- BUTTONS: sab blue buttons -> slate (Check Availability jaisa) ---------- */
+.oceanparadise-book-btn,
+.cta-button,
+.mobile-book-btn,
+.booking-action-clone,
+.contact-hero-btn{
+  background:#374151!important;
+  background-image:none!important;
+  color:#fff!important;
+  border:0!important;
+  border-radius:8px!important;
+  box-shadow:0 8px 18px rgba(55,65,81,.25)!important;
+}
+.oceanparadise-book-btn:hover,
+.cta-button:hover,
+.mobile-book-btn:hover,
+.booking-action-clone:hover,
+.contact-hero-btn:hover{
+  background:#1f2937!important;
+  background-image:none!important;
+  transform:translateY(-1px);
+}
+.oceanparadise-book-btn::before{display:none!important}
+
+/* ---------- MOBILE: top bar se Book Now hata, menu ke neeche ---------- */
+.mobile-book-btn{display:none}
+@media(max-width:768px){
+  .header .header-right{display:none!important}
+  .mobile-nav .mobile-book-btn{
+    display:flex;align-items:center;justify-content:center;
+    width:calc(100% - 40px);margin:14px 20px 22px;padding:14px 20px;
+    font-size:14px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;text-decoration:none;
+  }
+}
+
+/* hero text hata diya -> shade halka, photo saaf dikhe */
+.hp-hero-shade{background:linear-gradient(0deg,rgba(17,24,39,.28) 0%,rgba(17,24,39,0) 45%)!important}

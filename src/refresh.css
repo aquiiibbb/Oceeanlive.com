@@ -1,0 +1,85 @@
+/* =====================================================================
+   REFRESH - professional header, square images, light-gray headings
+   (main.jsx me sabse last import, isliye baaki CSS ko override karta hai)
+   ===================================================================== */
+:root{
+  --slate:#374151;
+  --slate-dark:#1f2937;
+  --title-gray:#8b94a3;
+  --header-h:112px;
+}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* ---------- HEADER: slate top bar + white nav ---------- */
+.header,.header.scrolled{background:#fff!important;backdrop-filter:none;box-shadow:0 1px 0 #eef0f3,0 6px 20px rgba(31,41,55,.06)}
+.topbar{background:var(--slate);}
+.topbar-inner{max-width:1400px;margin:0 auto;padding:0 30px;height:36px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.header .topbar-item,.header .topbar-item span{color:#e5e7eb;font-size:13px;font-weight:400;text-decoration:none;white-space:nowrap}
+.topbar-item{display:inline-flex;align-items:center;gap:9px;min-width:0}
+.topbar-item>span{overflow:hidden;text-overflow:ellipsis}
+.header a.topbar-item:hover,.header a.topbar-item:hover span{color:#fff}
+.topbar-ico{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;background:#fff;border-radius:6px;flex-shrink:0;font-style:normal}
+.header .topbar-ico,.header .topbar-ico svg{color:var(--slate)}
+
+.main-header{padding:10px 0;background:#fff}
+.logo-img{height:56px;filter:none}
+.logo:hover{transform:none}
+.desktop-nav{justify-content:flex-end;margin:0 28px}
+.nav-menu{gap:34px}
+.header .nav-link{color:var(--slate)!important;font-size:15px;font-weight:500!important;text-transform:none;letter-spacing:0;padding:8px 2px;text-shadow:none!important}
+.nav-link::before{height:2px;background:#4169e1}
+.nav-link:hover,.nav-link.active{color:var(--slate-dark)!important;text-shadow:none!important}
+.header-right{width:auto}
+.header .book-now-btn,.header a.book-now-btn:hover{background:var(--slate);color:#fff;border:0;border-radius:8px;padding:11px 24px;font-size:13px;font-weight:700;letter-spacing:.6px;box-shadow:0 8px 18px rgba(55,65,81,.28)}
+.header .book-now-btn:hover{background:var(--slate-dark);transform:none}
+
+/* mobile */
+.header .mobile-menu-toggle{background:#f3f4f6;border:1px solid #e5e7eb;color:var(--slate)}
+.header .mobile-menu-toggle:hover,.header .mobile-menu-toggle.active{background:var(--slate);border-color:var(--slate);color:#fff}
+.mobile-nav{background:#fff!important;backdrop-filter:none;box-shadow:0 14px 28px rgba(31,41,55,.12)}
+.header .mobile-nav-link,.header .mobile-nav-link span{color:var(--slate)!important}
+.header .mobile-nav-link.active,.header .mobile-nav-link.active span,.header .mobile-nav-link:hover,.header .mobile-nav-link:hover span{color:var(--slate-dark)!important}
+@media(max-width:768px){
+  .topbar-inner{padding:0 14px;height:32px}
+  .header .topbar-item,.header .topbar-item span{font-size:11.5px}
+  .topbar-item:first-child{flex:1}
+  .logo-img{height:46px}
+}
+@media(max-width:480px){
+  .topbar-item:first-child>span{max-width:190px}
+}
+
+/* ---------- HEADINGS: blue text -> light gray, cleaner look ---------- */
+.section-title-main,
+.oceanparadise-section-title-main,
+.photos-container .section-title-main,
+.contact-section-title,
+.contact-form-title,
+.ocean-amenity-category h2,
+.stat-item-clone h2,
+.stat-item-clone h3,
+.footer-section-clone h3,
+.title,
+.price-highlight{
+  color:var(--title-gray)!important;
+  -webkit-text-fill-color:var(--title-gray)!important;
+  background:none!important;
+  text-shadow:none!important;
+  font-weight:600;
+  letter-spacing:.2px;
+}
+.section-badge,.contact-section-badge{color:#6b7280!important;background:#f3f4f6!important;border:1px solid #e5e7eb!important;border-radius:0!important}
+.section-title-main::after,.title-line{background:var(--slate)!important}
+
+/* ---------- IMAGES: sirf Promises collage (home) me border-radius nahi ---------- */
+.collage-box,.collage-box img,.hp-collage-item,.hp-collage-item img{border-radius:0!important}
+
+/* ---------- HEADER HEIGHT: fixed header ke neeche page content ---------- */
+.main-header{height:76px;padding:0;display:flex;align-items:center}
+.main-header .header-container{width:100%}
+body{padding-top:var(--header-h)}
+@media(max-width:768px){
+  :root{--header-h:96px}
+  .main-header{height:64px}
+  .logo-img{height:44px}
+}

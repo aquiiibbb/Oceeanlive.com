@@ -1,0 +1,240 @@
+/* =====================================================================
+   HOME PAGE - light, clean, professional (all classes prefixed hp-)
+   ===================================================================== */
+.hp-home{--ink:#1f2937;--slate:#374151;--muted:#6b7280;--gray:#8b94a3;--line:#e5e7eb;--soft:#f7f8fa;--accent:#4169e1;
+  font-family:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:var(--slate);background:#fff;overflow-x:hidden}
+.hp-home *{box-sizing:border-box}
+.hp-home h1,.hp-home h2,.hp-home h3,.hp-home p{margin:0}
+.hp-wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+.hp-section{padding:84px 0}
+.hp-soft{background:var(--soft)}
+
+/* ---------- buttons ---------- */
+.hp-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 28px;font-size:14px;font-weight:600;letter-spacing:.3px;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:background .25s,color .25s,border-color .25s,transform .25s;font-family:inherit;border-radius:8px}
+.hp-btn-primary{background:var(--slate);color:#fff!important}
+.hp-btn-primary:hover{background:var(--ink);transform:translateY(-1px)}
+.hp-btn-light{background:#fff;color:var(--slate)!important;border-color:#fff}
+.hp-btn-light:hover{background:#f3f4f6}
+
+/* ---------- hero ---------- */
+.hp-hero{position:relative;height:clamp(460px,66vh,640px);overflow:hidden;background:#e5e7eb}
+.hp-hero-slides{position:absolute;inset:0}
+.hp-hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 55%;opacity:0;transition:opacity 1.2s ease}
+.hp-hero-img.is-active{opacity:1}
+.hp-hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(17,24,39,.62) 0%,rgba(17,24,39,.32) 45%,rgba(17,24,39,.05) 100%)}
+.hp-hero-content{position:relative;z-index:2;max-width:1240px;margin:0 auto;height:100%;padding:0 24px 40px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;color:#fff}
+.hp-eyebrow{font-size:12.5px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:#e5e7eb;margin-bottom:16px;padding-left:14px;border-left:3px solid #fff}
+.hp-hero-content h1{font-size:clamp(32px,4.6vw,56px);line-height:1.12;font-weight:600;letter-spacing:-.8px;max-width:680px;color:#fff;text-shadow:0 2px 24px rgba(0,0,0,.25)}
+.hp-hero-content p{margin-top:18px;max-width:520px;font-size:clamp(15px,1.4vw,18px);line-height:1.6;color:#f3f4f6;font-weight:400}
+.hp-hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.hp-hero-controls{position:absolute;z-index:3;right:24px;bottom:62px;display:flex;align-items:center;gap:12px}
+.hp-arrow{width:38px;height:38px;border:1px solid rgba(255,255,255,.55);background:rgba(255,255,255,.14);color:#fff;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;backdrop-filter:blur(4px);transition:background .2s;padding:0;border-radius:0}
+.hp-arrow:hover{background:rgba(255,255,255,.3)}
+.hp-dots{display:flex;gap:6px}
+.hp-dot{width:22px;height:3px;border:0;background:rgba(255,255,255,.45);cursor:pointer;padding:0;transition:background .2s,width .2s;border-radius:0}
+.hp-dot.is-active{background:#fff;width:34px}
+
+/* ---------- booking bar ---------- */
+.hp-booking-wrap{position:relative;z-index:5;max-width:1000px;margin:-44px auto 0;padding:0 24px}
+.hp-booking{background:#fff;border:1px solid var(--line);box-shadow:0 18px 50px rgba(31,41,55,.14);padding:20px 24px;display:grid;grid-template-columns:1fr 1fr auto;gap:18px;align-items:end;border-radius:10px}
+.hp-field label{display:block;font-size:11.5px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:var(--gray);margin-bottom:7px}
+.hp-field .react-datepicker-wrapper{width:100%}
+.hp-date-input{width:100%;height:50px;padding:0 42px 0 16px;border:1px solid #d1d5db!important;border-radius:8px!important;font-size:15px;font-weight:500;color:var(--ink);background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='%236b7280' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='5' width='18' height='16' rx='2'/%3E%3Cpath d='M3 10h18M8 3v4M16 3v4'/%3E%3C/svg%3E") no-repeat right 14px center;outline:none;cursor:pointer;font-family:inherit;transition:border-color .2s,box-shadow .2s}
+.hp-date-input:focus{border-color:var(--slate)!important;box-shadow:0 0 0 3px rgba(55,65,81,.12)}
+.hp-booking-btn{height:50px;padding:0 34px;white-space:nowrap}
+
+/* datepicker light theme */
+.hp-home .react-datepicker{border:1px solid var(--line)!important;border-radius:10px!important;box-shadow:0 18px 40px rgba(31,41,55,.16)!important;font-family:inherit;background:#fff;overflow:hidden}
+.hp-home .react-datepicker__header{background:#fff;border-bottom:1px solid var(--line);padding-top:12px}
+.hp-home .react-datepicker__current-month{color:var(--ink);font-weight:600;font-size:15px}
+.hp-home .react-datepicker__day-name{color:var(--gray);font-weight:600}
+.hp-home .react-datepicker__day{color:var(--slate);border-radius:6px}
+.hp-home .react-datepicker__day:hover{background:#f3f4f6}
+.hp-home .react-datepicker__day--selected,.hp-home .react-datepicker__day--keyboard-selected.react-datepicker__day--selected{background:var(--slate);color:#fff}
+.hp-home .react-datepicker__day--today{font-weight:700;background:transparent;color:var(--accent)}
+.hp-home .react-datepicker__day--disabled{color:#c7cbd1}
+.hp-home .react-datepicker__triangle{display:none}
+
+/* ---------- section headings ---------- */
+.hp-head{text-align:center;max-width:720px;margin:0 auto 46px}
+.hp-badge{display:inline-block;font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+.hp-title{font-size:clamp(26px,3vw,38px);line-height:1.2;font-weight:600;letter-spacing:-.4px;color:var(--gray)}
+.hp-title:after{content:'';display:block;width:46px;height:3px;background:var(--slate);margin:16px auto 0}
+.hp-title-left:after{margin-left:0}
+.hp-sub{margin-top:14px;color:var(--muted);font-size:16px}
+
+/* ---------- highlights ---------- */
+.hp-highlights{padding:96px 0 56px}
+.hp-highlight-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--line);background:#fff}
+.hp-highlight{display:flex;gap:16px;align-items:center;padding:26px 24px;border-right:1px solid var(--line)}
+.hp-highlight:last-child{border-right:0}
+.hp-highlight-ico{flex-shrink:0;width:52px;height:52px;display:inline-flex;align-items:center;justify-content:center;background:var(--soft);color:var(--slate);border-radius:50%}
+.hp-highlight h3{font-size:16px;font-weight:600;color:var(--ink)}
+.hp-highlight p{font-size:13.5px;color:var(--muted);margin-top:3px;line-height:1.45}
+
+/* ---------- about ---------- */
+.hp-about{display:grid;grid-template-columns:1.05fr 1fr;gap:70px;align-items:center}
+.hp-about-media{position:relative;padding:0 60px 60px 0}
+.hp-about-main{display:block;width:100%;height:440px;object-fit:cover;box-shadow:0 20px 50px rgba(31,41,55,.14);border-radius:12px}
+.hp-about-sub{position:absolute;right:0;bottom:0;width:52%;height:230px;object-fit:cover;border:8px solid #fff;box-shadow:0 16px 40px rgba(31,41,55,.18);border-radius:12px}
+.hp-about-copy p{margin-top:20px;font-size:16px;line-height:1.8;color:var(--muted)}
+.hp-title-left{text-align:left}
+.hp-checks{list-style:none;margin:26px 0 30px;padding:0;display:grid;gap:12px}
+.hp-checks li{display:flex;gap:12px;align-items:flex-start;font-size:15px;color:var(--slate);line-height:1.5}
+.hp-checks li span{flex-shrink:0;width:24px;height:24px;display:inline-flex;align-items:center;justify-content:center;background:var(--soft);color:var(--slate);border:1px solid var(--line);border-radius:50%}
+.hp-checks li span svg{width:14px;height:14px}
+.hp-link{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;letter-spacing:.4px;text-transform:uppercase;color:var(--slate);text-decoration:none;border-bottom:2px solid var(--slate);padding-bottom:4px;transition:gap .2s}
+.hp-link:hover{gap:12px;color:var(--ink)}
+
+/* ---------- good to know ---------- */
+.hp-know-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:20px}
+.hp-know{background:#fff;border:1px solid var(--line);padding:28px 20px;text-align:center;transition:transform .25s,box-shadow .25s;border-radius:12px}
+.hp-know:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(31,41,55,.09)}
+.hp-know-ico{width:56px;height:56px;margin:0 auto 16px;display:flex;align-items:center;justify-content:center;background:var(--soft);color:var(--slate);border-radius:50%}
+.hp-know h3{font-size:14px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;color:var(--ink);margin-bottom:12px}
+.hp-know-main{font-size:15.5px;font-weight:600;color:var(--slate)}
+.hp-know-note{font-size:13px;color:var(--muted);margin-top:6px;line-height:1.5}
+
+/* ---------- explore ---------- */
+.hp-explore-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.hp-explore{display:block;text-decoration:none;background:#fff;border:1px solid var(--line);overflow:hidden;transition:box-shadow .3s,transform .3s;border-radius:12px}
+.hp-explore:hover{box-shadow:0 20px 44px rgba(31,41,55,.12);transform:translateY(-4px)}
+.hp-explore img{display:block;width:100%;height:240px;object-fit:cover;transition:transform .6s}
+.hp-explore:hover img{transform:scale(1.04)}
+.hp-explore{overflow:hidden}
+.hp-explore-body{padding:24px 24px 26px}
+.hp-explore h3{font-size:20px;font-weight:600;color:var(--ink)}
+.hp-explore p{margin:8px 0 18px;color:var(--muted);font-size:15px}
+
+/* ---------- promises collage (square corners) ---------- */
+.hp-collage{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.hp-collage-item{position:relative;margin:0;overflow:hidden;background:#e5e7eb;border-radius:0}
+.hp-collage-item.big{grid-column:span 3;height:340px}
+.hp-collage-item.small{grid-column:span 2;height:260px}
+.hp-collage-item img{width:100%;height:100%;object-fit:cover;display:block;border-radius:0;transition:transform .7s}
+.hp-collage-item:hover img{transform:scale(1.05)}
+.hp-collage-item figcaption{position:absolute;left:0;right:0;bottom:0;padding:44px 20px 18px;color:#fff;font-size:13px;font-weight:600;letter-spacing:1.2px;text-transform:uppercase;background:linear-gradient(0deg,rgba(17,24,39,.72),rgba(17,24,39,0))}
+
+/* ---------- CTA ---------- */
+.hp-cta{position:relative;min-height:380px;display:flex;align-items:center;justify-content:center;overflow:hidden;text-align:center}
+.hp-cta>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 60%}
+.hp-cta-shade{position:absolute;inset:0;background:rgba(17,24,39,.55)}
+.hp-cta-body{position:relative;z-index:2;padding:60px 24px;color:#fff;max-width:760px}
+.hp-cta-body h2{line-height:1.25;font-size:clamp(26px,3.4vw,40px);font-weight:600;letter-spacing:-.4px;color:#fff}
+.hp-cta-body p{margin-top:14px;font-size:17px;color:#e5e7eb}
+.hp-cta .hp-hero-actions{justify-content:center}
+
+/* ---------- responsive ---------- */
+@media(max-width:1100px){
+  .hp-know-grid{grid-template-columns:repeat(3,1fr)}
+  .hp-highlight-grid{grid-template-columns:repeat(2,1fr)}
+  .hp-highlight:nth-child(2){border-right:0}
+  .hp-highlight:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .hp-about{gap:44px}
+}
+@media(max-width:860px){
+  .hp-section{padding:60px 0}
+  .hp-highlights{padding:72px 0 40px}
+  .hp-about{grid-template-columns:1fr}
+  .hp-about-main{height:320px}
+  .hp-about-sub{height:180px}
+  .hp-explore-grid{grid-template-columns:1fr}
+  .hp-explore img{height:220px}
+  .hp-collage{grid-template-columns:repeat(2,1fr);gap:12px}
+  .hp-collage-item.big{grid-column:span 2;height:240px}
+  .hp-collage-item.small{grid-column:span 1;height:200px}
+  .hp-collage-item.small:last-child{grid-column:span 2}
+}
+@media(max-width:768px){
+  .hp-hero{height:clamp(420px,62vh,520px)}
+  .hp-hero-content{padding-bottom:70px}
+  .hp-hero-shade{background:linear-gradient(0deg,rgba(17,24,39,.65) 0%,rgba(17,24,39,.2) 60%,rgba(17,24,39,.1) 100%)}
+  .hp-hero-controls{right:16px;bottom:62px}
+  .hp-booking-wrap{margin-top:-36px;padding:0 14px}
+  .hp-booking{grid-template-columns:1fr 1fr;padding:16px;gap:12px}
+  .hp-booking-btn{grid-column:1/-1;width:100%}
+  .hp-date-input{font-size:14px;padding-left:12px}
+  .hp-btn{padding:13px 22px}
+}
+@media(max-width:560px){
+  .hp-wrap{padding:0 16px}
+  .hp-know-grid{grid-template-columns:1fr 1fr}
+  .hp-know:last-child{grid-column:span 2}
+  .hp-highlight-grid{grid-template-columns:1fr}
+  .hp-highlight{border-right:0;border-bottom:1px solid var(--line)}
+  .hp-highlight:last-child{border-bottom:0}
+  .hp-about-media{padding:0 28px 40px 0}
+  .hp-about-main{height:260px}
+  .hp-about-sub{height:140px;border-width:5px}
+  .hp-hero-actions .hp-btn{flex:1 1 auto}
+  .hp-hero-controls .hp-arrow{display:none}
+}
+@media(max-width:420px){
+  .hp-booking{grid-template-columns:1fr}
+}
+
+/* =====================================================================
+   HERO FIT: page khulte hi hero + booking bar poora ek screen me dikhe
+   (final.css ke rules ko !important se override karta hai)
+   ===================================================================== */
+.hp-home .hp-hero{
+  height:calc(100vh - var(--header-h,112px) - 100px)!important;
+  min-height:460px!important;
+  max-height:780px!important;
+}
+.hp-home .hp-hero-img{object-position:center 38%!important}
+.hp-home .hp-hero-shade{background:linear-gradient(0deg,rgba(17,24,39,.22) 0%,rgba(17,24,39,0) 40%)!important}
+.hp-home .hp-hero-controls{bottom:70px}
+@media(max-width:768px){
+  .hp-home .hp-hero{height:clamp(300px,48vh,430px)!important;min-height:300px!important;max-height:430px!important}
+  .hp-home .hp-hero-img{object-position:center 30%!important}
+}
+
+/* =====================================================================
+   DATEPICKER - light blue-gray theme
+   (.hp-home ke bahar bhi chalta hai, kyunki mobile me calendar portal me khulta hai)
+   ===================================================================== */
+.react-datepicker{border:1px solid #d5dde8!important;border-radius:14px!important;background:#fff!important;box-shadow:0 18px 44px rgba(71,92,122,.22)!important;overflow:hidden}
+.react-datepicker__header{background:#eaf0f7!important;border-bottom:1px solid #d5dde8!important;padding-top:14px!important}
+.react-datepicker__current-month{color:#33465f!important;font-weight:600}
+.react-datepicker__day-name{color:#7b8da6!important;font-weight:600}
+.react-datepicker__day{color:#40526b!important;border-radius:8px!important;transition:background .15s,color .15s}
+.react-datepicker__day:hover{background:#dce6f2!important;color:#2b3d55!important}
+.react-datepicker__day--outside-month{color:#b9c4d3!important}
+.react-datepicker__day--disabled,.react-datepicker__day--disabled:hover{color:#c3ccd9!important;background:transparent!important}
+.react-datepicker__day--today{background:#eaf0f7!important;color:#4f6f9f!important;font-weight:700!important}
+.react-datepicker__day--selected,
+.react-datepicker__day--keyboard-selected,
+.react-datepicker__day--selected:hover{background:#b9cde4!important;color:#26405f!important;font-weight:700!important}
+.react-datepicker__navigation-icon::before{border-color:#7b8da6!important}
+.react-datepicker__navigation:hover .react-datepicker__navigation-icon::before{border-color:#33465f!important}
+.react-datepicker__triangle{display:none!important}
+
+/* ---- calendar: richer light blue-gray ---- */
+.react-datepicker{border:1px solid #b9cadf!important;box-shadow:0 20px 50px rgba(61,88,126,.30)!important;background:#f7f9fc!important}
+.react-datepicker__month-container{background:#f7f9fc}
+.react-datepicker__header{background:linear-gradient(180deg,#d6e4f4 0%,#c3d6ec 100%)!important;border-bottom:1px solid #b2c6df!important}
+.react-datepicker__current-month{color:#243b5a!important;font-weight:700!important}
+.react-datepicker__day-name{color:#4d6a91!important;font-weight:700!important}
+.react-datepicker__day{color:#2f4565!important;font-weight:500}
+.react-datepicker__day:hover{background:#d3e2f3!important;color:#1f3555!important}
+.react-datepicker__day--outside-month{color:#a9b9cf!important}
+.react-datepicker__day--today{background:#e3edf8!important;color:#3f6aa3!important;box-shadow:inset 0 0 0 1.5px #8fb0d8}
+.react-datepicker__day--selected,
+.react-datepicker__day--keyboard-selected,
+.react-datepicker__day--selected:hover{background:linear-gradient(145deg,#7ea3cf,#5f87b9)!important;color:#fff!important;font-weight:700!important;box-shadow:0 4px 10px rgba(79,119,172,.35)}
+.react-datepicker__navigation-icon::before{border-color:#4d6a91!important}
+.react-datepicker__navigation:hover .react-datepicker__navigation-icon::before{border-color:#1f3555!important}
+
+/* =====================================================================
+   BOOKING BAR - patla (kam height)
+   ===================================================================== */
+.hp-home .hp-booking{padding:12px 20px!important;gap:14px!important}
+.hp-home .hp-field label{margin-bottom:4px!important;font-size:11px!important}
+.hp-home .hp-date-input{height:42px!important;font-size:14.5px!important}
+.hp-home .hp-booking-btn{height:42px!important;padding:0 28px!important;font-size:14px!important}
+.hp-home .hp-booking-wrap{margin-top:-34px!important}
+@media(max-width:768px){
+  .hp-home .hp-booking{padding:12px!important;gap:10px!important}
+  .hp-home .hp-booking-wrap{margin-top:-28px!important}
+}

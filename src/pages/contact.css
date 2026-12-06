@@ -1,0 +1,102 @@
+/* =====================================================================
+   CONTACT PAGE - clean, light, gray/slate theme
+   ===================================================================== */
+.contact-main-wrapper{
+  --ink:#1f2937;--slate:#374151;--muted:#6b7280;--gray:#8b94a3;--line:#e5e7eb;--soft:#f7f8fa;
+  width:100%;overflow-x:hidden;position:relative;background:#fff;color:var(--slate);
+}
+.ct-wrap,.contact-container{max-width:1180px;margin:0 auto;padding:0 24px}
+
+/* ---------- quick cards ---------- */
+.ct-quick{padding:0;margin-top:-56px;position:relative;z-index:5}
+.ct-quick-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.ct-quick-card{display:flex;align-items:center;gap:18px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 24px;text-decoration:none;color:inherit;box-shadow:0 14px 36px rgba(31,41,55,.10);transition:transform .25s,box-shadow .25s}
+.ct-quick-card:hover{transform:translateY(-3px);box-shadow:0 20px 44px rgba(31,41,55,.14)}
+.ct-ico{flex-shrink:0;width:52px;height:52px;border-radius:50%;background:var(--soft);border:1px solid var(--line);color:var(--slate);display:inline-flex;align-items:center;justify-content:center;font-size:18px}
+.ct-quick-card h3{font-size:16px;font-weight:600;color:var(--ink);margin:0 0 4px}
+.ct-quick-card p{margin:0;font-size:14.5px;line-height:1.55;color:var(--muted);word-break:break-word}
+
+/* ---------- form + image ---------- */
+.ct-main{padding:72px 0 80px}
+.ct-split{display:grid;grid-template-columns:.9fr 1.1fr;gap:0;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 20px 50px rgba(31,41,55,.08);background:#fff}
+.ct-side{position:relative;min-height:560px;display:flex;align-items:flex-end;color:#fff}
+.ct-side img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
+.ct-side-shade{position:absolute;inset:0;background:linear-gradient(0deg,rgba(17,24,39,.82) 0%,rgba(17,24,39,.35) 55%,rgba(17,24,39,.1) 100%)}
+.ct-side-body{position:relative;z-index:2;padding:36px 34px}
+.ct-side-body h2{font-size:clamp(24px,2.6vw,32px);line-height:1.2;color:#fff!important;-webkit-text-fill-color:#fff!important;margin:12px 0 10px}
+.ct-side-body p{margin:0;font-size:15.5px;line-height:1.7;color:#e5e7eb;max-width:380px}
+.ct-badge{display:inline-block;font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--muted)}
+.ct-badge-light{color:#e5e7eb}
+
+.ct-form-card{padding:44px 44px 40px}
+.ct-form-title{font-size:clamp(24px,2.6vw,32px);line-height:1.2;margin:0;color:var(--ink)!important;-webkit-text-fill-color:var(--ink)!important}
+.ct-form-sub{margin:8px 0 28px;color:var(--muted);font-size:15px}
+.ct-form{display:grid;gap:18px}
+.ct-row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.ct-field label{display:block;font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--gray);margin-bottom:7px}
+.ct-field label span{color:#b45353;margin-left:3px}
+.ct-field input,.ct-field select,.ct-field textarea{width:100%;border:1px solid #d1d5db;border-radius:10px;background:#fff;color:var(--ink);font-size:15px;padding:0 14px;height:48px;outline:none;transition:border-color .2s,box-shadow .2s}
+.ct-field textarea{height:auto;min-height:130px;padding:13px 14px;resize:vertical;line-height:1.6}
+.ct-field input::placeholder,.ct-field textarea::placeholder{color:#a3aab5}
+.ct-field input:focus,.ct-field select:focus,.ct-field textarea:focus{border-color:var(--slate);box-shadow:0 0 0 3px rgba(55,65,81,.12)}
+.ct-phone{display:grid;grid-template-columns:170px 1fr;gap:10px}
+.ct-submit{height:50px;border:0;border-radius:10px;background:var(--slate);color:#fff;font-size:14.5px;font-weight:600;letter-spacing:.6px;cursor:pointer;transition:background .2s,transform .2s;box-shadow:0 10px 22px rgba(55,65,81,.22)}
+.ct-submit:hover{background:var(--ink);transform:translateY(-1px)}
+.ct-status{padding:13px 16px;border-radius:10px;font-size:14.5px}
+.ct-status.is-ok{background:#f0f5f1;color:#355e3b;border:1px solid #d5e4d8}
+.ct-status.is-error{background:#faf0f0;color:#8a3b3b;border:1px solid #efd5d5}
+
+/* ---------- section headers (FAQ / map) ---------- */
+.contact-section-header{text-align:center;max-width:640px;margin:0 auto 34px}
+.contact-section-badge{display:inline-block;padding:0;margin-bottom:10px;font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;background:none!important;border:0!important;box-shadow:none;color:var(--muted)!important}
+.contact-section-title{font-size:clamp(26px,3vw,36px);line-height:1.2;margin:0 0 12px}
+.contact-section-title:after{content:'';display:block;width:46px;height:3px;background:var(--slate);margin:14px auto 0}
+.contact-section-subtitle{margin:0 auto;color:var(--muted);font-size:16px;line-height:1.6}
+
+/* ---------- FAQ ---------- */
+.contact-faq-section{padding:72px 0;background:var(--soft)}
+.contact-faq-container{max-width:860px;margin:0 auto;display:grid;gap:12px}
+.contact-faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:none;transition:border-color .2s,box-shadow .2s}
+.contact-faq-item:hover{border-color:#cfd4dc;box-shadow:0 8px 22px rgba(31,41,55,.06)}
+.contact-faq-question{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 22px;cursor:pointer}
+.contact-faq-question h3{margin:0;font-size:16px;font-weight:600;line-height:1.45;color:var(--ink)}
+.contact-faq-icon{flex-shrink:0;width:30px;height:30px;border-radius:50%;background:var(--soft);color:var(--slate);display:inline-flex;align-items:center;justify-content:center;font-size:12px;transition:transform .3s,background .2s}
+.contact-faq-icon.contact-faq-open{transform:rotate(180deg);background:var(--slate);color:#fff}
+.contact-faq-answer{max-height:0;overflow:hidden;transition:max-height .35s ease,padding .35s ease;padding:0 22px}
+.contact-faq-answer.contact-faq-open{max-height:300px;padding:0 22px 20px}
+.contact-faq-answer p{margin:0;color:var(--muted);font-size:15px;line-height:1.7}
+
+/* ---------- map ---------- */
+.contact-map-section{padding:72px 0 84px}
+.contact-map-wrapper{border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 14px 36px rgba(31,41,55,.08)}
+.contact-map-wrapper iframe{display:block;width:100%;height:420px;filter:grayscale(.35)}
+.contact-location-details{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;justify-content:center;margin-top:26px}
+.contact-detail-item{display:flex;align-items:center;gap:10px;font-size:15px;color:var(--slate);box-shadow:none!important;border-radius:0!important}
+.contact-detail-item svg{color:var(--gray)}
+.contact-directions-btn{display:inline-flex;align-items:center;gap:10px;padding:13px 26px;border-radius:10px;background:var(--slate);color:#fff!important;font-size:14px;font-weight:600;text-decoration:none;box-shadow:0 10px 22px rgba(55,65,81,.2)!important;transition:background .2s}
+.contact-directions-btn:hover{background:var(--ink)}
+
+/* ---------- responsive ---------- */
+@media(max-width:960px){
+  .ct-split{grid-template-columns:1fr}
+  .ct-side{min-height:300px}
+  .ct-quick-grid{grid-template-columns:1fr}
+  .ct-quick{margin-top:-36px}
+}
+@media(max-width:600px){
+  .ct-wrap,.contact-container{padding:0 16px}
+  .ct-form-card{padding:28px 20px}
+  .ct-row{grid-template-columns:1fr}
+  .ct-phone{grid-template-columns:1fr}
+  .ct-main{padding:48px 0 56px}
+  .contact-faq-section,.contact-map-section{padding:52px 0}
+  .contact-map-wrapper iframe{height:320px}
+}
+
+
+/* =====================================================================
+   HERO HEIGHT - Amenities page jaisi (same height)
+   ===================================================================== */
+.contact-main-wrapper .ocean-hero-banner{height:clamp(420px,58vh,600px)!important;min-height:420px!important}
+.contact-main-wrapper .ocean-hero-img{object-position:center 35%}
+@media(max-width:768px){.contact-main-wrapper .ocean-hero-banner{height:clamp(340px,48vh,460px)!important;min-height:340px!important}}
