@@ -65,6 +65,7 @@ export default function Photos() {
       title="Hotel Photos in Ocean Shores WA | Ocean Paradise Hotel"
       description="View Ocean Paradise Hotel & Resort photos featuring oceanfront rooms, beach views, indoor pool, hotel amenities, and family-friendly accommodations in Ocean Shores WA near beach access."
       canonical="/photo"
+      keywords={["oceanfront hotels in ocean shores washington", "oceanfront hotels in ocean shores wa", "beachfront hotels ocean shores wa", "beachfront hotels in ocean shores", "hotels on the beach in ocean shores wa", "ocean shores hotels with ocean view", "ocean shores beach", "downtown ocean shores", "olympic national park"]}
     />
     {/* Decorative Pattern */}
     <div className="royal-pattern"></div>

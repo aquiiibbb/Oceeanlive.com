@@ -465,6 +465,7 @@ export default function AmenitiesPremium() {
         title="Hotel Amenities in Ocean Shores WA | Ocean Paradise Hotel"
         description="Explore Ocean Paradise Hotel & Resort amenities in Ocean Shores WA including beach access, ocean view rooms, indoor pool, hot tub, free WiFi, free parking, mini golf, pet-friendly rooms, family-friendly facilities, and comfortable beachfront accommodations near Ocean Shores beach."
         canonical="/amenities"
+        keywords={["ocean shores hotel with indoor pool", "ocean shores hotels with pool", "hotel in ocean shores washington with indoor pool", "ocean shores hotel pet friendly", "hotels in ocean shores wa pet friendly", "ocean shores hotels dog friendly", "ocean shores hotels with jacuzzi tubs in room", "ocean shores beach"]}
       />
       {/* Hero Section */}
       <div className="ocean-hero-banner">

@@ -60,4 +60,28 @@
     <changefreq>monthly</changefreq>
     <priority>0.86</priority>
   </url>
+  <url>
+    <loc>https://www.oceanparadisehotel.us/hotels-in-ocean-shores-wa/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.88</priority>
+  </url>
+  <url>
+    <loc>https://www.oceanparadisehotel.us/oceanfront-hotels-ocean-shores-wa/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.88</priority>
+  </url>
+  <url>
+    <loc>https://www.oceanparadisehotel.us/downtown-ocean-shores-hotel/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.88</priority>
+  </url>
+  <url>
+    <loc>https://www.oceanparadisehotel.us/olympic-national-park-hotel-ocean-shores/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.88</priority>
+  </url>
 </urlset>

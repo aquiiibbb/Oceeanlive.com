@@ -9,6 +9,39 @@ const SITE_NAME = "Ocean Paradise Hotel & Resort - Cheap Hotel in Ocean Shores W
 const BASE_URL = "https://www.oceanparadisehotel.us";
 const DEFAULT_IMAGE = `${BASE_URL}/og-image.jpg`;
 
+// Default keywords (existing ones kept) + core Ocean Shores keywords.
+// Pages can add more through the optional `keywords` prop (array of strings).
+const DEFAULT_KEYWORDS = [
+  "Ocean Shores hotel",
+  "Cheap hotel in Ocean Shores WA",
+  "Hotel in Ocean Shores WA",
+  "Ocean Shores beach hotel",
+  "Oceanfront hotel Ocean Shores",
+  "Beachfront hotel in Ocean Shores",
+  "Hotel near Ocean Shores beach",
+  "Ocean Shores resort",
+  "Affordable hotel in Ocean Shores WA",
+  "Family friendly hotel Ocean Shores",
+  "Pet friendly hotel Ocean Shores",
+  "Ocean view hotel Ocean Shores",
+  "Hotel near Ocean Shores Convention Center",
+  "Hotel with indoor pool Ocean Shores",
+  "Free WiFi hotel Ocean Shores",
+  "773 Ocean Shores Blvd NW hotel",
+  "hotels in ocean shores wa",
+  "hotels in ocean shores washington",
+  "hotels ocean shores washington state",
+  "motels in ocean shores washington",
+  "lodging in ocean shores washington",
+  "lodging in ocean shores wa",
+  "cheap hotels in ocean shores washington",
+  "cheap hotels in ocean shores wa",
+  "ocean shores hotels cheap",
+  "ocean shores beach",
+  "downtown ocean shores",
+  "olympic national park"
+];
+
 function SeoHead({
   title,
   description = "Ocean Paradise Hotel & Resort is an affordable beachfront hotel in Ocean Shores WA located at 773 Ocean Shores Blvd NW near beach access, Chance A La Mer State Park, and Ocean Shores Convention Center.",
@@ -18,7 +51,18 @@ function SeoHead({
   type = "website",
   noIndex = false,
   jsonLd = null,
+  keywords = [],
 }) {
+  const seen = new Set();
+  const allKeywords = [...DEFAULT_KEYWORDS, ...keywords]
+    .filter((k) => {
+      const key = k.trim().toLowerCase();
+      if (!key || seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    })
+    .join(", ");
+
   const fullTitle = title
     ? `${title} | ${SITE_NAME}`
     : "Cheap Hotel in Ocean Shores WA | Ocean Paradise Beachfront Hotel";
@@ -31,10 +75,7 @@ function SeoHead({
 
       <meta name="description" content={description} />
 
-      <meta
-        name="keywords"
-        content="Ocean Shores hotel, Cheap hotel in Ocean Shores WA, Hotel in Ocean Shores WA, Ocean Shores beach hotel, Oceanfront hotel Ocean Shores, Beachfront hotel in Ocean Shores, Hotel near Ocean Shores beach, Ocean Shores resort, Affordable hotel in Ocean Shores WA, Family friendly hotel Ocean Shores, Pet friendly hotel Ocean Shores, Ocean view hotel Ocean Shores, Hotel near Ocean Shores Convention Center, Hotel with indoor pool Ocean Shores, Free WiFi hotel Ocean Shores, 773 Ocean Shores Blvd NW hotel"
-      />
+      <meta name="keywords" content={allKeywords} />
 
       <meta name="robots" content={noIndex ? "noindex, nofollow" : "index, follow"} />
       <link rel="canonical" href={fullCanonical} />

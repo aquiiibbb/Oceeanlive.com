@@ -11,6 +11,7 @@ const BOOKING_URL = "https://bookingengine.stayflexi.com/?hotel_id=34243";
 
 const keywordPages = {
   "/pet-friendly-hotel-ocean-shores": {
+    keywords: ["ocean shores hotel pet friendly", "hotels in ocean shores wa pet friendly", "ocean shores hotels dog friendly"],
     title: "Pet Friendly Hotel in Ocean Shores WA | Ocean Paradise Hotel",
     h1: "Pet Friendly Hotel in Ocean Shores WA",
     description:
@@ -36,6 +37,7 @@ const keywordPages = {
     ]
   },
   "/hotel-with-pool-ocean-shores-wa": {
+    keywords: ["ocean shores hotel with indoor pool", "ocean shores hotels with pool", "hotel in ocean shores washington with indoor pool", "ocean shores hotels with jacuzzi tubs in room"],
     title: "Hotel with Pool in Ocean Shores WA | Ocean Paradise Hotel",
     h1: "Hotel with Pool in Ocean Shores WA",
     description:
@@ -57,10 +59,12 @@ const keywordPages = {
     faqs: [
       ["Does Ocean Paradise Hotel have a pool?", "Yes, Ocean Paradise Hotel & Resort lists an indoor pool and hot tub among its guest amenities."],
       ["Is the hotel good for families?", "Yes, the hotel offers family-friendly rooms and amenities suitable for Ocean Shores trips."],
+      ["Are there jacuzzi tubs in the rooms?", "Please contact the hotel for current room features, including in-room jacuzzi tub availability for your dates."],
       ["Can I book direct?", "Yes, guests can book direct through the hotel booking link or contact the hotel by phone."]
     ]
   },
   "/cheap-hotel-ocean-shores-wa": {
+    keywords: ["cheap hotels in ocean shores washington", "cheap hotels in ocean shores wa", "ocean shores hotels cheap"],
     title: "Cheap Hotel in Ocean Shores WA | Ocean Paradise Hotel",
     h1: "Cheap Hotel in Ocean Shores WA",
     description:
@@ -86,6 +90,7 @@ const keywordPages = {
     ]
   },
   "/hotel-near-ocean-shores-beach": {
+    keywords: ["ocean shores beach", "beachfront hotels in ocean shores", "hotels on the beach in ocean shores wa"],
     title: "Hotel Near Ocean Shores Beach | Ocean Paradise Hotel",
     h1: "Hotel Near Ocean Shores Beach",
     description:
@@ -111,6 +116,7 @@ const keywordPages = {
     ]
   },
   "/ocean-shores-hotel-with-free-parking": {
+    keywords: ["hotels in ocean shores wa", "lodging in ocean shores wa"],
     title: "Ocean Shores Hotel with Free Parking | Ocean Paradise Hotel",
     h1: "Ocean Shores Hotel with Free Parking",
     description:
@@ -134,6 +140,157 @@ const keywordPages = {
       ["Is the hotel good for road trips?", "Yes, the Ocean Shores Blvd NW location works well for guests driving to the Washington coast."],
       ["Can I get directions?", "Yes, guests can use the contact page for the hotel map and directions link."]
     ]
+  },
+  "/hotels-in-ocean-shores-wa": {
+      "title": "Hotels, Motels & Lodging in Ocean Shores WA | Ocean Paradise Hotel",
+      "h1": "Hotels in Ocean Shores, Washington",
+      "description": "Looking for hotels, motels or lodging in Ocean Shores WA? Ocean Paradise Hotel & Resort offers comfortable rooms, indoor pool, free parking, WiFi and pet-friendly stays near the beach.",
+      "intro": "Ocean Shores has a wide range of places to stay, from small motels to full-service hotels. Ocean Paradise Hotel & Resort gives guests a comfortable, practical base for a Washington coast getaway, with room options for couples, families and groups.",
+      "keywords": [
+          "hotels in ocean shores wa",
+          "hotels in ocean shores washington",
+          "hotels ocean shores washington state",
+          "motels in ocean shores washington",
+          "lodging in ocean shores washington",
+          "lodging in ocean shores wa",
+          "cheap hotels in ocean shores washington",
+          "cheap hotels in ocean shores wa",
+          "ocean shores hotels cheap"
+      ],
+      "sections": [
+          {
+              "heading": "Lodging in Ocean Shores for Every Kind of Trip",
+              "body": "Whether you are planning a quick weekend, a family vacation or a stop on a Pacific Northwest road trip, our rooms are set up for easy stays. Guests can choose from queen and king room options and enjoy free WiFi, free parking and an indoor pool."
+          },
+          {
+              "heading": "Convenient Location on Ocean Shores Blvd",
+              "body": "The hotel is at 773 Ocean Shores Blvd NW, close to beach access, local dining, shops and Ocean Shores attractions, so you spend less time driving and more time on the coast."
+          }
+      ],
+      "faqs": [
+          [
+              "What types of lodging does Ocean Paradise Hotel offer?",
+              "Ocean Paradise Hotel & Resort offers hotel rooms with queen and king bed options. See the rooms page for current room types."
+          ],
+          [
+              "Where is the hotel located?",
+              "The hotel is at 773 Ocean Shores Blvd NW, Ocean Shores, WA 98569."
+          ],
+          [
+              "Can I book direct?",
+              "Yes, you can book direct through the hotel booking link or call +1 360-289-0664."
+          ]
+      ]
+  },
+  "/oceanfront-hotels-ocean-shores-wa": {
+      "title": "Oceanfront & Beachfront Hotels in Ocean Shores WA | Ocean Paradise Hotel",
+      "h1": "Oceanfront and Beachfront Hotels in Ocean Shores WA",
+      "description": "Stay at Ocean Paradise Hotel & Resort for a beach hotel experience in Ocean Shores WA with ocean-view options, beach access nearby, indoor pool, free parking and WiFi.",
+      "intro": "If you want to wake up close to the Pacific, Ocean Paradise Hotel & Resort puts you near Ocean Shores beach access with comfortable rooms and useful amenities for a coastal stay.",
+      "keywords": [
+          "oceanfront hotels in ocean shores washington",
+          "oceanfront hotels in ocean shores wa",
+          "beachfront hotels ocean shores wa",
+          "beachfront hotels in ocean shores",
+          "hotels on the beach in ocean shores wa",
+          "ocean shores hotels with ocean view"
+      ],
+      "sections": [
+          {
+              "heading": "Beach Hotel Stay in Ocean Shores",
+              "body": "Ocean Shores is known for its wide Pacific beaches, sunsets and relaxed coastal pace. Staying close to the beach makes it easy to enjoy morning walks, beachcombing and sunset views, then return to the hotel for the pool, WiFi and parking."
+          },
+          {
+              "heading": "Ocean View Rooms",
+              "body": "Room views vary by room type. Please contact the hotel when booking to ask about ocean-view availability for your dates."
+          }
+      ],
+      "faqs": [
+          [
+              "Is Ocean Paradise Hotel close to the beach?",
+              "Yes, the hotel is near Ocean Shores beach access and is a convenient base for beach trips."
+          ],
+          [
+              "Are ocean view rooms available?",
+              "Ocean-view availability depends on the room and dates. Call +1 360-289-0664 to ask."
+          ],
+          [
+              "What amenities are available?",
+              "Guests can use WiFi, free parking, an indoor pool, hot tub and mini golf."
+          ]
+      ]
+  },
+  "/downtown-ocean-shores-hotel": {
+      "title": "Hotel Near Downtown Ocean Shores & Ocean Shores Beach | Ocean Paradise Hotel",
+      "h1": "Hotel Near Downtown Ocean Shores",
+      "description": "Ocean Paradise Hotel & Resort is a convenient hotel near downtown Ocean Shores and Ocean Shores beach, with free parking, WiFi, indoor pool and comfortable rooms.",
+      "intro": "Staying near downtown Ocean Shores means shops, restaurants and the beach are never far away. Ocean Paradise Hotel & Resort sits on Ocean Shores Blvd NW, a practical base for exploring the town.",
+      "keywords": [
+          "downtown ocean shores",
+          "ocean shores beach",
+          "hotels in ocean shores wa",
+          "hotels in ocean shores washington"
+      ],
+      "sections": [
+          {
+              "heading": "Close to Shops, Dining and the Beach",
+              "body": "From the hotel you can head out for local dining, shopping, events at the Ocean Shores Convention Center and walks on Ocean Shores beach, then return for pool time and a comfortable night."
+          },
+          {
+              "heading": "Easy Parking and Simple Arrival",
+              "body": "Free parking keeps arrival simple for guests driving in from Seattle, Olympia, Tacoma or Portland."
+          }
+      ],
+      "faqs": [
+          [
+              "Is the hotel near downtown Ocean Shores?",
+              "Yes, the hotel is on Ocean Shores Blvd NW in Ocean Shores, close to the main town area and beach access."
+          ],
+          [
+              "Is there parking?",
+              "Yes, free parking is available for hotel guests."
+          ],
+          [
+              "How do I get directions?",
+              "Use the contact page for the hotel map and directions link."
+          ]
+      ]
+  },
+  "/olympic-national-park-hotel-ocean-shores": {
+      "title": "Hotel for Olympic National Park Trips | Ocean Shores WA | Ocean Paradise Hotel",
+      "h1": "Ocean Shores Hotel for Olympic National Park Trips",
+      "description": "Plan a Washington coast trip from Ocean Paradise Hotel & Resort in Ocean Shores WA, a comfortable base with free parking, WiFi and indoor pool for Olympic National Park day trips.",
+      "intro": "Many travelers combine Ocean Shores beaches with a visit to Olympic National Park and the Olympic Peninsula. Ocean Paradise Hotel & Resort offers a comfortable place to rest between coastal days and longer scenic drives.",
+      "keywords": [
+          "olympic national park",
+          "ocean shores beach",
+          "hotels in ocean shores wa",
+          "hotels in ocean shores washington"
+      ],
+      "sections": [
+          {
+              "heading": "A Coastal Base for Your Olympic Peninsula Trip",
+              "body": "Spend a day on the Ocean Shores beach, then plan scenic drives toward the Olympic Peninsula. Please check current drive times and park conditions before you travel."
+          },
+          {
+              "heading": "Rest and Recharge",
+              "body": "After a long day outdoors, guests can relax in the indoor pool and hot tub, use free WiFi and park free at the hotel."
+          }
+      ],
+      "faqs": [
+          [
+              "Is Ocean Paradise Hotel in Olympic National Park?",
+              "No. The hotel is in Ocean Shores, WA, and is a convenient coastal base for travelers planning Olympic Peninsula trips."
+          ],
+          [
+              "Is parking free?",
+              "Yes, free parking is listed as a hotel amenity."
+          ],
+          [
+              "Can I book direct?",
+              "Yes, book through the hotel booking link or call +1 360-289-0664."
+          ]
+      ]
   }
 };
 
@@ -196,6 +353,7 @@ export default function SeoKeywordPage() {
         title={page.title}
         description={page.description}
         canonical={pathname}
+        keywords={page.keywords}
         jsonLd={buildJsonLd(page, pathname)}
       />
 

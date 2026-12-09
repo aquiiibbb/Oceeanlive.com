@@ -221,6 +221,7 @@ export default function Rooms() {
       title="Cheap Hotel Rooms in Ocean Shores WA | Ocean Paradise Hotel"
       description="Explore affordable oceanfront hotel rooms at Ocean Paradise Hotel & Resort in Ocean Shores WA near beach access. Enjoy free WiFi, indoor pool, free parking, mini golf, pet-friendly stays, and family-friendly accommodations on the Washington coast."
       canonical="/rooms"
+      keywords={["oceanfront hotels in ocean shores washington", "oceanfront hotels in ocean shores wa", "beachfront hotels ocean shores wa", "beachfront hotels in ocean shores", "hotels on the beach in ocean shores wa", "ocean shores hotels with ocean view", "ocean shores hotels with jacuzzi tubs in room", "cheap hotels in ocean shores washington", "cheap hotels in ocean shores wa", "ocean shores hotels cheap", "hotels in ocean shores wa", "hotels in ocean shores washington"]}
     />
     {/* Hero Section - same as Amenities */}
     <div className="ocean-hero-banner">

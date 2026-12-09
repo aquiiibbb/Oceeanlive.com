@@ -86,6 +86,7 @@ export default function Contact() {
       title="Contact Ocean Paradise Hotel in Ocean Shores WA"
       description="Contact Ocean Paradise Hotel & Resort in Ocean Shores WA for hotel bookings, directions, room reservations, guest support, and beachfront accommodations near Ocean Shores beach."
       canonical="/contact"
+      keywords={["hotels in ocean shores wa", "hotels in ocean shores washington", "hotels ocean shores washington state", "motels in ocean shores washington", "lodging in ocean shores washington", "lodging in ocean shores wa", "ocean shores beach", "downtown ocean shores", "olympic national park"]}
     />
     {/* Hero Section - same as Amenities */}
     <div className="ocean-hero-banner">

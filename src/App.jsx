@@ -25,6 +25,10 @@ function App() {
           <Route path="/cheap-hotel-ocean-shores-wa" element={<SeoKeywordPage />} />
           <Route path="/hotel-near-ocean-shores-beach" element={<SeoKeywordPage />} />
           <Route path="/ocean-shores-hotel-with-free-parking" element={<SeoKeywordPage />} />
+          <Route path="/hotels-in-ocean-shores-wa" element={<SeoKeywordPage />} />
+          <Route path="/oceanfront-hotels-ocean-shores-wa" element={<SeoKeywordPage />} />
+          <Route path="/downtown-ocean-shores-hotel" element={<SeoKeywordPage />} />
+          <Route path="/olympic-national-park-hotel-ocean-shores" element={<SeoKeywordPage />} />
         </Routes>
         <Footer />
       </BrowserRouter>
